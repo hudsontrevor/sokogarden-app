@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green"
+    tools:context=".ContactUsActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact us "
+            android:textSize="35sp"
+            android:textColor="#8FE474"
+            android:layout_margin="20dp"
+
+            android:textStyle="bold"
+            android:padding="15dp"
+            android:textAlignment="center"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/shape1"
+            />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edit_text_bg"
+            android:orientation="vertical">
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/lightblue"
+                android:text="Call us now "
+                android:textSize="20sp"
+                android:layout_margin="10dp"
+                android:id="@+id/callBtn"/>
+
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/lightblue"
+                android:layout_margin="10dp"
+                android:text="Write a sms "
+                android:id="@+id/textUsBtn"/>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/lightblue"
+                android:layout_margin="10dp"
+                android:text="Text on whatsapp "
+                android:id="@+id/WhatsappBtn"/>
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</ScrollView>

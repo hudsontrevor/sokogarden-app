@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardElevation="25dp"
+    android:padding="1dp"
+    android:layout_margin="10dp"
+    android:backgroundTint="@color/lightblue"
+    app:cardCornerRadius="15dp"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="3dp"
+        android:background="@drawable/edit_text_bg"
+        android:padding="27dp"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="fitCenter"
+            android:id="@+id/product_photo"
+            android:layout_marginBottom="10dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/green"
+            android:layout_marginBottom="10dp"
+            android:id="@+id/product_name"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This is a greate product with amaizing ftrs"
+            android:textColor="@color/green"
+            android:textSize="20sp"
+            android:layout_marginBottom="10dp"
+            android:id="@+id/product_description"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ksh 1000"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#ffA500"
+            android:id="@+id/product_cost"
+            android:layout_marginBottom="10dp"
+            />
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Purchase now"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:layout_margin="20dp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/lightblue"
+            android:id="@+id/purchase"/>
+
+
+
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

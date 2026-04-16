@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green"
+    tools:context=".SignUpActivty">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:layout_margin="20dp"
+            android:textAlignment="center"
+            android:padding="20dp"
+            android:text="Sign Up"
+            android:background="@drawable/shape1"
+            android:textColor="@color/green"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/edit_text_bg"
+                    android:orientation="vertical">
+
+
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColorHint="@color/green"
+                        android:background="@color/lightblue"
+                        android:padding="15dp"
+                        android:layout_margin="10dp"
+                        android:drawablePadding="10dp"
+                        android:id="@+id/username"
+                        android:drawableStart="@drawable/baseline_account_circle_24"
+                        android:textSize="25sp"
+                        android:hint="Enter username"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColorHint="@color/green"
+                        android:background="@color/lightblue"
+                        android:padding="15dp"
+                        android:layout_margin="10dp"
+                        android:id="@+id/email"
+                        android:drawablePadding="10dp"
+                        android:drawableStart="@drawable/baseline_email_24"
+                        android:textSize="25sp"
+                        android:hint="Enter email"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="10dp"
+                        android:textColorHint="@color/green"
+                        android:hint="Enter Phone"
+                        android:background="@color/lightblue"
+                        android:textColor="@color/green"
+                        android:padding="15dp"
+                        android:layout_margin="10dp"
+                        android:textSize="25sp"
+                        android:id="@+id/phone"
+                        android:drawableStart="@drawable/baseline_local_phone_24"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Enter password"
+                        android:textColorHint="@color/green"
+                        android:drawablePadding="10dp"
+                        android:padding="10dp"
+                        android:drawableStart="@drawable/baseline_password_24"
+                        android:background="@color/lightblue"
+                        android:layout_margin="10dp"
+                        android:textSize="25sp"
+                        android:id="@+id/password"
+                        />
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:layout_margin="10dp"
+                        android:id="@+id/signUp_btn"
+                        android:text="Sign up"
+                        android:textSize="25sp"
+                        android:textStyle="bold"
+                        android:padding="10dp"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:text="Already have an account? sign in "
+                            android:textStyle="italic"
+                            android:textSize="20sp"
+                            android:textAlignment="center"
+                            android:id="@+id/signIN_txt"
+                            android:layout_margin="10dp"/>
+
+                </LinearLayout>
+
+
+
+    </LinearLayout>
+
+</ScrollView>
